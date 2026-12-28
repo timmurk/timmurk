@@ -96,6 +96,7 @@ Can financial news predict the next market regime? Regimes of the S&P 500 are la
 |:--|:--|
 | [**Predictive Geometry: experimental supplement**](https://github.com/timmurk/Predictive-Geometry-of-Hidden-Trajectories-in-Transformers) | Repository of the NeurIPS26 paper |
 | [**Limitations of Normalization in Attention Mechanism**](https://github.com/timmurk/Limitations-of-normalization-in-attention-mechanism) | Repository of the NeurIPS25 paper |
+| [**Hessian optimization principles in LLMs**](https://github.com/timmurk/hessian-optimization-principles-llm) | Experiments on the pullback Fisher operator, the Hessian of the prediction's KL w.r.t. hidden states: KL prediction, low rank, token pruning, quantization, CMA-ES |
 | [**Utility-based market making**](https://github.com/timmurk/Utility-based-market-making) | Market-making environment with utility-based rewards, an Avellaneda–Stoikov baseline and a DQN agent |
 | [**Limit order book dynamics**](https://github.com/timmurk/Limit-order-book-dynamics) | Notebook implementation of limit-order-book models and optimal trading strategies |
 | [**Zoo-Escape game**](https://github.com/timmurk/Zoo-Escape-Game) | A small C++ written game from scratch|
